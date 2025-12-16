@@ -1,13 +1,13 @@
-const firstName = "John";
-const lastName = "Doe";
-const birthYear = 1990;
+const firstName = "Narek";
+const lastName = "Baghramyan";
+const birthYear = 2003;
 const currentYear = 2025;
 const isStudent = true;
 const hobbies = ["reading", "traveling", "coding"];
 const contact = {
-    email: "john.doe@mail.ru",
-    phone: "+1234567890",
-    city: "New York"
+    email: "baghramyannarek300@gmail.com",
+    phone: "+374344357478",
+    city: "Spitak"
 };
 
 console.log(`Hi, my name is ${firstName} ${lastName}. I live in ${contact.city}.`)
@@ -30,33 +30,43 @@ if (ageNumber === ageString) {
 }
 
 let score = 67;
+let grade;
 
-console.log("Your score is:", score);
-
-if (score >= 70) {
-    console.log("You passed the exam.");
+if (score < 60) {
+    grade = "F";
+} else if (score >= 60 && score <= 69) {
+    grade = "D";
+} else if (score >= 70 && score <= 79) {
+    grade = "C";
+} else if (score >= 80 && score <= 89) {
+    grade = "B";
+} else if (score >= 90 && score <= 100) {
+    grade = "A";
 }
 
-else {
-    console.log("You failed.");
+switch (grade) {
+    case "F":
+        console.log("Needs serious effort");
+        break;
+    case "D":
+        console.log("Try harder");
+        break;
+    case "C":
+        console.log("Keep improving");
+        break;
+    case "B":
+        console.log("Good job");
+        break;
+    case "A":
+        console.log("Excellent work");
+        break;
+    default:
+        console.log("Invalid grade");
+        break;
 }
 
-if (score >= 90) {
-    console.log("Excellent work!");
-}
-
-else if (score >= 80) {
-    console.log("Good job!");
-}
-
-else if (score >= 70) {
-    console.log("Keep improving.");
-}
-
-else if (score >= 60) {
-    console.log("Try harder.");
-}
-
-else if (score < 60) {
-    console.log("Needs serious effort.");
-}
+console.log(
+    (grade === "F" || grade === "D") 
+    ? "You failed." 
+    : "You passed."
+);
