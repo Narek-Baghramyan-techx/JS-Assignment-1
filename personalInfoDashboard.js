@@ -1,19 +1,36 @@
+// ===============================
+// Variable Declarations
+// ===============================
 const firstName = "Narek";
 const lastName = "Baghramyan";
 const birthYear = 2003;
 const currentYear = 2025;
 const isStudent = true;
+
 const hobbies = ["reading", "traveling", "coding"];
+
 const contact = {
     email: "baghramyannarek300@gmail.com",
     phone: "+374344357478",
     city: "Spitak"
 };
 
-console.log(`Hi, my name is ${firstName} ${lastName}. I live in ${contact.city}.`)
 
-console.log(`I am ${currentYear - birthYear} years old and currently ${isStudent ? "a student" : "not a student"}.`)
+// ===============================
+// Template Literals & Output
+// ===============================
+console.log(`Hi, my name is ${firstName} ${lastName}. I live in ${contact.city}.`);
 
+console.log(
+    `I am ${currentYear - birthYear} years old and currently ${
+        isStudent ? "a student" : "not a student"
+    }.`
+);
+
+
+// ===============================
+// Type Coercion & Comparison
+// ===============================
 const ageString = '25';
 const ageNumber = 25;
 
@@ -29,6 +46,10 @@ if (ageNumber === ageString) {
     console.log("The values are not equal using '==='");
 }
 
+
+// ===============================
+// Conditional Logic (Grading System)
+// ===============================
 let score = 67;
 let grade;
 
@@ -44,6 +65,10 @@ if (score < 60) {
     grade = "A";
 }
 
+
+// ===============================
+// Switch Statement (Grade Feedback)
+// ===============================
 switch (grade) {
     case "F":
         console.log("Needs serious effort");
@@ -62,11 +87,14 @@ switch (grade) {
         break;
     default:
         console.log("Invalid grade");
-        break;
 }
 
+
+// ===============================
+// Ternary Operator (Pass / Fail)
+// ===============================
 console.log(
-    (grade === "F" || grade === "D") 
-    ? "You failed." 
-    : "You passed."
+    (grade === "F" || grade === "D")
+        ? "You failed."
+        : "You passed."
 );
